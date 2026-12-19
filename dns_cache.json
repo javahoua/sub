@@ -9955,6 +9955,10 @@
     "checked": 1789639447.0047154,
     "is_ir": false
   },
+  "cache.loyalsmile.net": {
+    "checked": 1797638941.2622473,
+    "is_ir": true
+  },
   "cache.she-happ.com": {
     "checked": 1786436354.581478,
     "is_ir": false
@@ -17429,6 +17433,10 @@
   },
   "dorecloud.global.ssl.fastly.net": {
     "checked": 1790869761.1321127,
+    "is_ir": false
+  },
+  "dornqimer.global.ssl.fastly.net": {
+    "checked": 1797638941.2622473,
     "is_ir": false
   },
   "dostavka.yandex.ru": {
@@ -50209,6 +50217,10 @@
   },
   "shopiks.riseapps.uk": {
     "checked": 1791146040.8125293,
+    "is_ir": false
+  },
+  "shopm.mobile-signal.sbs": {
+    "checked": 1797638941.2622473,
     "is_ir": false
   },
   "shopper.applepie-recipe.ru": {
