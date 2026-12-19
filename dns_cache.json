@@ -792,7 +792,7 @@
     "is_ir": false
   },
   "1fastli-name.global.ssl.fastly.net": {
-    "checked": 1795125651.344862,
+    "checked": 1797719273.1398244,
     "is_ir": false
   },
   "1fdsna119228928ops2smtab228aasddsd1ea11442026825.3-plus.info": {
@@ -4796,7 +4796,7 @@
     "is_ir": false
   },
   "albaniji.global.ssl.fastly.net": {
-    "checked": 1795125651.344862,
+    "checked": 1797719273.1398244,
     "is_ir": false
   },
   "alblack.vodniki.monster": {
@@ -13208,7 +13208,7 @@
     "is_ir": false
   },
   "copy_az_channel_nufilter_a11ia.global.ssl.fastly.net": {
-    "checked": 1795125651.344862,
+    "checked": 1797719273.1398244,
     "is_ir": false
   },
   "copy_az_channel_nufilter_a1i.global.ssl.fastly.net": {
@@ -56106,6 +56106,10 @@
   "tr-03.shadowfiend.org": {
     "checked": 1791131646.2501385,
     "is_ir": false
+  },
+  "tr-1-tun.holiocard.com": {
+    "checked": 1797719273.1398244,
+    "is_ir": true
   },
   "tr-1-v6.starsping.com": {
     "checked": 1789459455.8060575,
