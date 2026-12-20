@@ -8315,6 +8315,10 @@
     "checked": 1790929153.3398867,
     "is_ir": false
   },
+  "bcg6lo3o7fnb.global.ssl.fastly.net": {
+    "checked": 1797788824.5840735,
+    "is_ir": false
+  },
   "bcvb34-floral-violet-1700.3wra1xun.workers.dev": {
     "checked": 1789843712.9629622,
     "is_ir": false
@@ -29737,6 +29741,10 @@
   },
   "jdnw9cjw8cw9.pvxconncet.cyou": {
     "checked": 1788689010.3643854,
+    "is_ir": false
+  },
+  "jdtznin50fel.global.ssl.fastly.net": {
+    "checked": 1797788824.5840735,
     "is_ir": false
   },
   "jdvymxi.cvewfjg.shop": {
@@ -60870,6 +60878,10 @@
   "voip9.divar.mom": {
     "checked": 1786397653.3560085,
     "is_ir": false
+  },
+  "voldemort.wingerdt.org": {
+    "checked": 1797788824.5840735,
+    "is_ir": true
   },
   "volexproxy.karjadidd.workers.dev": {
     "checked": 1789957110.4909418,
