@@ -4183,6 +4183,10 @@
     "checked": 1787145505.4517834,
     "is_ir": false
   },
+  "adfstat.yandex.ru": {
+    "checked": 1797729658.3565335,
+    "is_ir": false
+  },
   "adgof.mgodping12.xyz": {
     "checked": 1787364243.6811407,
     "is_ir": true
@@ -35384,7 +35388,7 @@
     "is_ir": false
   },
   "mitivpn---ss--s---mitivpn-66e.global.ssl.fastly.net": {
-    "checked": 1794876541.16206,
+    "checked": 1797729658.3565335,
     "is_ir": false
   },
   "mitivpn---us--s---mitivpn-1.global.ssl.fastly.net": {
@@ -43169,6 +43173,14 @@
   },
   "play.googleapis.com": {
     "checked": 1796157412.4070377,
+    "is_ir": false
+  },
+  "play.googleapis.com/?telegram---mehrosaboran": {
+    "checked": 1797729658.3565335,
+    "is_ir": false
+  },
+  "play.googleapis.com/?telegram---planb_net---planb_net---planb_net---planb_net": {
+    "checked": 1797729658.3565335,
     "is_ir": false
   },
   "play.mc.js.cool": {
