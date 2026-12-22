@@ -1,5 +1,5 @@
 {
-    "updated": "1405/10/01 07:03",
+    "updated": "1405/10/01 14:19",
     "ir_filter": {
         "source": "RIPE NCC",
         "cidr_network_count": 2557,
@@ -7,8 +7,8 @@
         "ipv6_network_count": 579
     },
     "subscriptions": {
-        "sub-full": 1246,
-        "sub-medium": 1246,
+        "sub-full": 1236,
+        "sub-medium": 1236,
         "sub-lite": 750,
         "sub-tiny": 300,
         "ir": 300,
@@ -16,9 +16,9 @@
     },
     "channels": {
         "persianvpnhub": {
-            "configs": 277,
+            "configs": 268,
             "active": true,
-            "last_config": "1405/10/01 02:55"
+            "last_config": "1405/10/01 07:51"
         },
         "prrofile_purple": {
             "configs": 135,
@@ -28,7 +28,7 @@
         "FreakConfig": {
             "configs": 849,
             "active": true,
-            "last_config": "1405/09/30 23:49"
+            "last_config": "1405/10/01 13:46"
         }
     }
 }
