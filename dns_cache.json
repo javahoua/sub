@@ -28947,6 +28947,10 @@
     "checked": 1790972367.8115377,
     "is_ir": false
   },
+  "ir.persion.shop": {
+    "checked": 1798020121.1163957,
+    "is_ir": true
+  },
   "ir.rootit.online": {
     "checked": 1787177901.569267,
     "is_ir": true
@@ -64324,7 +64328,7 @@
     "is_ir": false
   },
   "www.microsoft.com": {
-    "checked": 1795403417.9137409,
+    "checked": 1798020121.1163957,
     "is_ir": false
   },
   "www.microsoft.com#free x114 @outline_vpn": {
