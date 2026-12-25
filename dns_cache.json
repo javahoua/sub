@@ -6467,6 +6467,10 @@
     "checked": 1787736845.2241406,
     "is_ir": false
   },
+  "app.snapp.taxi": {
+    "checked": 1798214400.136913,
+    "is_ir": true
+  },
   "app.stiga.com": {
     "checked": 1789308267.7321177,
     "is_ir": false
@@ -7813,6 +7817,10 @@
   },
   "aws.com": {
     "checked": 1786398554.4661274,
+    "is_ir": false
+  },
+  "aws12-4383.ir-learn.com": {
+    "checked": 1798214400.136913,
     "is_ir": false
   },
   "aws14-9484.ir-learn.com": {
@@ -48043,6 +48051,10 @@
     "checked": 1787116695.971318,
     "is_ir": false
   },
+  "s1.usingtool.shop": {
+    "checked": 1798214400.136913,
+    "is_ir": true
+  },
   "s1.vpncustomize.dns-dynamic.net": {
     "checked": 1786164486.6482313,
     "is_ir": false
@@ -48298,6 +48310,10 @@
   "s4.cnavippanel.com": {
     "checked": 1789957110.4909418,
     "is_ir": false
+  },
+  "s4.usingtool.shop": {
+    "checked": 1798214400.136913,
+    "is_ir": true
   },
   "s4.vip-canepanel.xyz": {
     "checked": 1785585826.0704145,
