@@ -4499,6 +4499,10 @@
     "checked": 1785394162.6707947,
     "is_ir": false
   },
+  "agatha.global.ssl.fastly.net": {
+    "checked": 1798404809.661916,
+    "is_ir": false
+  },
   "aged-leaf-04aa-ppal03.midosib237.workers.dev": {
     "checked": 1787919548.1264813,
     "is_ir": false
@@ -4533,6 +4537,10 @@
   },
   "agmtj96fgu.static-mirror.site": {
     "checked": 1790239732.8359551,
+    "is_ir": false
+  },
+  "agnes.global.ssl.fastly.net": {
+    "checked": 1798404809.661916,
     "is_ir": false
   },
   "agroup.us2.ilovegairport.com": {
@@ -17428,7 +17436,7 @@
     "is_ir": false
   },
   "dlx-2.viralforge.ru": {
-    "checked": 1795802075.981413,
+    "checked": 1798404809.661916,
     "is_ir": false
   },
   "dm.xsv2ray.cfd": {
@@ -24680,7 +24688,7 @@
     "is_ir": false
   },
   "gemini.google.com": {
-    "checked": 1795802075.981413,
+    "checked": 1798404809.661916,
     "is_ir": false
   },
   "gemini.yump.online": {
@@ -25756,7 +25764,7 @@
     "is_ir": false
   },
   "gr.anten2.com": {
-    "checked": 1795802075.981413,
+    "checked": 1798404809.661916,
     "is_ir": true
   },
   "gr.convexia.net": {
@@ -25792,7 +25800,7 @@
     "is_ir": false
   },
   "gr.v2xpin.top": {
-    "checked": 1795802075.981413,
+    "checked": 1798404809.661916,
     "is_ir": true
   },
   "gr1.fifapes.monster": {
@@ -25992,7 +26000,7 @@
     "is_ir": false
   },
   "grok.com": {
-    "checked": 1789124655.5883014,
+    "checked": 1798404809.661916,
     "is_ir": false
   },
   "grok.setlisting.ru": {
@@ -29033,6 +29041,14 @@
   },
   "ipv4.yasharteam.com": {
     "checked": 1795886854.3259118,
+    "is_ir": false
+  },
+  "ipv4.zedmodeonfu.cyou": {
+    "checked": 1798404809.661916,
+    "is_ir": false
+  },
+  "ipv44.zedmodeonfu.cyou": {
+    "checked": 1798404809.661916,
     "is_ir": false
   },
   "ipv6.flash.try-me.store": {
@@ -33060,7 +33076,7 @@
     "is_ir": false
   },
   "looabnetheroijji.global.ssl.fastly.net": {
-    "checked": 1795802075.981413,
+    "checked": 1798404809.661916,
     "is_ir": false
   },
   "looaboi4jji.global.ssl.fastly.net": {
@@ -34848,7 +34864,7 @@
     "is_ir": false
   },
   "me.anten2.com": {
-    "checked": 1795802075.981413,
+    "checked": 1798404809.661916,
     "is_ir": false
   },
   "me.echo-license.gr": {
